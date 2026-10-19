@@ -114,9 +114,9 @@ The system is being developed with additional dashboard functionality, QC workfl
 
 ## 👨‍💻 Author
 
-**Prit Pal Singh**
+**Jasmeet Kaur**
 
-BBA Student | Django & Business Management Project
+BCA Student | Django & Business Management Project
 
 ---
 
