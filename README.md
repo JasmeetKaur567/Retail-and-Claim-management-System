@@ -116,7 +116,7 @@ The system is being developed with additional dashboard functionality, QC workfl
 
 **Jasmeet Kaur**
 
-BCA Student | Django & Business Management Project
+MCA Student | Django & Business Management Project
 
 ---
 
